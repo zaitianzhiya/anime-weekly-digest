@@ -27,7 +27,7 @@
     },
     "evt:6c3a5298e0d9": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W49",
+      "last_seen_week": "2026-W50",
       "title": "TVアニメ『転生した大聖女は、聖女であることをひた隠す』描きおろしイラストが目印！ 「BS11アニメガイドブック」が9月28日より ..."
     },
     "evt:a404ad70e01d": {
@@ -807,7 +807,7 @@
     },
     "evt:ae7b9527fcf7": {
       "first_seen_week": "2026-W46",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W50",
       "title": "Oricon Enterprises Share Price"
     },
     "evt:fafcb93eaa12": {
@@ -1224,6 +1224,116 @@
       "first_seen_week": "2026-W49",
       "last_seen_week": "2026-W49",
       "title": "斥资两百亿，迪士尼拍了一部中年玛丽苏，网友：全世界都爱看红果"
+    },
+    "evt:aee54a15ea5f": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Where in the World Is \"That Time I Got Reincarnated as a Slime\" Popular? | The World Map of Isekai Anime Seen Through Data"
+    },
+    "evt:8f6466dbb804": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "10 greatest anime of the 1980s, according to My Anime List"
+    },
+    "evt:06d718556f95": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "The Heroines in my Graduation Albums Anime Adaptation Announced"
+    },
+    "evt:a53643375d16": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Korean Police Make Arrests in Crackdown on Illegal Webtoon Sites Linked to Gambling"
+    },
+    "evt:ac9e9235bd0f": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "New 2027 Crunchyroll Anime Gives a Fairy Tale Classic a Murderous Twist – Watch Trailer"
+    },
+    "evt:4b4d152fe684": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Crunchyroll Confirms Major Isekai Return for Season 2 After 4 Years – Watch Trailer"
+    },
+    "evt:216ebbc7fa2d": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "「銀だこ」とアニメ「鬼滅の刃」コラボ! 話題の「ぜったいうまい!たこ焼」が再来"
+    },
+    "evt:7ea558c78f0f": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "The Best-Selling Books of 2026: 'The Encyclopedia of Amazing Habits' Takes the Triple Crown in Japan, While the U.S. Race Remains Undecided [Annual Bestsellers]"
+    },
+    "evt:41d29cb8d480": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "“收费时代”来了？以往免费的东西如今全收费，网友：想钱想疯了"
+    },
+    "evt:f5c910c5d23d": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "米粒影业留下遗书，动画公司的旧商业模式已经撑不住了"
+    },
+    "evt:3558ff881660": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "黄金品牌，正在想办法让消费者忘掉克价"
+    },
+    "evt:9e81ffec601b": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "AI短剧热潮来袭，动画产业如何迎接新变革？"
+    },
+    "evt:925ff5bc8fc2": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "辛尤里这几套，黑蕾丝和绿裙子反差挺大"
+    },
+    "evt:a3ec355f3bbd": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "宁德时代成立储能科技公司，注册资本50亿"
+    },
+    "evt:f18fbbc292f4": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "How Disney+ helped sequels thrive and left originals like ‘Hexed’ behind"
+    },
+    "evt:f1341d47c94a": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Ryan Gosling, Seth Rogen among Canadian nominees for Golden Globes"
+    },
+    "evt:6673742e9320": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Did the Golden Globes snub 'You Can See Everything'?"
+    },
+    "evt:7ca1ef16de7d": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Sony releases trailer for final animated Spider-Man trilogy film — Variety"
+    },
+    "evt:f78ee89c9957": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "‘The Simpsons Movie 2’ Trailer Spoofs ‘Avengers: Doomsday,’ Shows Homer as Captain America and Reveals Film Title"
+    },
+    "evt:34c6aedd4479": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "New Simpsons film titled The Simpsons vs. The Future: The Movie — Variety"
+    },
+    "evt:d8283530bda4": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "范丞丞领衔主演、蒋勤勤友情主演《再来一次》：身份番位与循环闯关设定为何成热点？"
+    },
+    "evt:e6661a10548b": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "《千里江山图》剧版1月抢跑影版春节档，张若昀朱一龙同演陈千里，先手是王炸还是垫脚石"
     }
   }
 }
